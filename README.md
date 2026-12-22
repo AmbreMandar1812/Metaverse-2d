@@ -18,10 +18,13 @@
    -run `pnpm install`
 3. In the metaverse/apps/http folder
    -run `npm install`
-4. In the metaverse/apps/ws folder
+   -run `npm run dev`
+5. In the metaverse/apps/ws folder
    -run `npm install`
-5. In the metaverse/apps/frontend folder
+   -run `npm run dev`
+7. In the metaverse/apps/frontend folder
    -run `npm install`
+   -run `npm run dev`
 
 Your project should be running locally : [here](http://localhost:5173/)
 
